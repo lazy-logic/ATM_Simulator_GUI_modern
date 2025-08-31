@@ -16,7 +16,33 @@ It supports **checking balance, deposits, withdrawals, transfers**, and generate
 
 ---
 
-Requirements
+## Requirements
+
 Make sure you have Python 3.8+ installed, then install the dependencies:
 
+```bash
 pip install pillow ttkbootstrap
+```
+
+## Usage
+
+To run the ATM Simulator, execute the `main.py` script:
+
+```bash
+python main.py
+```
+
+This will launch the GUI where you can interact with the ATM.
+
+## Project Structure
+
+- **`main.py`**: The main entry point of the application. It contains the GUI code and the ATM logic.
+- **`atm-bg.jpg`**: The background image used in the GUI.
+- **`atm_receipt.txt`**: The receipt file generated after each session.
+
+> [!NOTE]
+> The files `commands.py`, `accounts.py`, and `accounts.csv` are not used in the current version of the application and can be safely removed.
+
+## License
+
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
